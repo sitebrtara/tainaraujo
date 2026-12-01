@@ -1,0 +1,37 @@
+SITE — TAINÁ ARAÚJO
+====================
+
+COMO PUBLICAR
+1. Descompacte o .zip.
+2. Envie TODO o conteúdo desta pasta (index.html, favicon.svg, robots.txt,
+   .htaccess e a pasta "assets") para a pasta raiz do domínio na hospedagem
+   — normalmente "public_html" (Hostinger, HostGator, Locaweb, cPanel).
+3. Acesse o domínio no navegador. Pronto.
+
+Também funciona arrastando a pasta para Netlify Drop (app.netlify.com/drop)
+ou subindo no Vercel / GitHub Pages.
+
+ESTRUTURA
+index.html                 página principal
+favicon.svg                ícone da aba
+assets/css/style.css       visual e animações
+assets/js/main.js          gráficos, contadores e interações
+assets/img/                fotos, imagem de compartilhamento (og-image.jpg)
+
+COMO EDITAR
+- Textos e números: abra o index.html em qualquer editor (VS Code, Bloco de Notas).
+- Números dos cards: procure por data-to="..." (ex.: data-to="20" = 20K).
+- Gráfico de crescimento: em assets/js/main.js, linha "const v=[...]"
+  (seguidores em milhares, de dezembro a novembro).
+- Barras de idade/cidades/formatos: atributos data-h, data-w, data-v no index.html.
+- Trocar foto: substitua o arquivo em assets/img mantendo o mesmo nome.
+
+IMPORTANTE
+Seguidores (20 mil) e publicações (313) são reais. Engajamento, alcance,
+gênero, idade e cidades são exemplos — substitua pelos dados do
+Instagram Insights antes de divulgar para marcas.
+
+Ao publicar, troque no index.html o caminho da imagem de compartilhamento
+por um endereço completo, ex.:
+  <meta property="og:image" content="https://SEUDOMINIO.com.br/assets/img/og-image.jpg">
+para a prévia aparecer certinha no WhatsApp.
